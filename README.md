@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
 </div>
-I am an Undergraduate Student Who Loves Backend Development <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Indonesia.
+I am a Freshgraduate Who Loves Backend Development <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Indonesia.
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=montserrat&weight=700&size=25&pause=1000&color=00F726&center=true&vCenter=true&width=435&lines=Andhika+Rizky+Repository" alt="Typing SVG"/>
 </a>
@@ -15,7 +15,7 @@ I am an Undergraduate Student Who Loves Backend Development <img src="https://me
 
 ---
 ### :woman_technologist: About Me :
-- :telescope: I am currently working on thesis management system as a backend developer to fulfill my undergraduate degree.
+- :telescope: I am currently working as a software engineer at an IT contractor company.
 
 - :seedling: Exploring Kotlin and Python.
 
