@@ -15,7 +15,7 @@ I am a Freshgraduate Who Loves Backend Development <img src="https://media.giphy
 
 ---
 ### :woman_technologist: About Me :
-- :telescope: I am currently working as a software engineer at an IT contractor company. All of my commits are in a private repo.
+- :telescope: I am currently working as a IT Infrastructure Engineer.
 
 - :seedling: Exploring Kotlin and Python.
 
